@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    /* Use min-height to allow content to grow and prevent overflow issues */
+    min-height: 100vh;
+    /* Use flexbox to perfectly center the content */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Add some padding for smaller screens */
+    padding: 1rem;
+}
+
+.name{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    text-align: center; /* Ensures text is centered if it wraps on small screens */
+}
+
+/* Responsive font sizes using clamp() for fluid typography */
+.fn, .title {
+    font-size: clamp(2.5rem, 10vw, 5rem); /* min, preferred, max */
+    line-height: 1.2;
+}
